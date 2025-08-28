@@ -56,7 +56,7 @@ export function Hero() {
             <div className="relative">
               <div className="w-80 h-80 rounded-full overflow-hidden border-8 border-white shadow-2xl">
                 <Image
-                  src="/80906DDD-129F-4EA5-9DCC-B8F59B893B68_1_201_a.heic?height=320&width=320"
+                  src="/80906DDD-129F-4EA5-9DCC-B8F59B893B68_1_201_a.jpg?height=320&width=320"
                   alt="Your Name"
                   width={320}
                   height={320}
